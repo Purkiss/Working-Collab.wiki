@@ -1,0 +1,2 @@
+When sharing final documents on onedrive, you should ensure the document is sent as read-only, this can be done by selecting the file on your onedrive, clicking the share button and using the globe icon to untick 'allow editing'.
+You can now freely share this link to colleagues through safe means.
