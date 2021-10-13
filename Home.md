@@ -1,1 +1,1 @@
-Welcome to the Working-Collab wiki!
+The purpose of this wiki is to share information on the responsible use of data, how to access and share it, and how to do this safely.
